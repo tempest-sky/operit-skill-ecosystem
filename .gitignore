@@ -1,0 +1,34 @@
+# API Keys and Secrets
+**/api_key
+**/*.key
+**/.env
+configs/*_api_keys.json
+
+# Operit runtime files
+*.log
+*.cache
+server_status.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
