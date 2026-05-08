@@ -43,6 +43,8 @@
 
 ## 📦 技能列表
 
+### 核心 Skill（5 个）
+
 | Skill 名称 | 功能描述 | 使用场景 |
 |------------|----------|----------|
 | `file_manager` | 文件浏览、移动、复制、删除、重命名 | 日常文件管理 |
@@ -50,7 +52,12 @@
 | `skill_activator` | 一键扫描并激活所有可用 skill | 对话初始化 |
 | `skill_maker` | Skill 制作辅助，提供模板和最佳实践 | 开发新技能 |
 | `system_maintenance` | 缓存清理、日志管理、系统诊断 | 系统维护 |
-| `clarification_first` | 关键信息缺失时暂停并询问用户 | 避免错误执行 |
+
+### 策略型 Skill（1 个）
+
+| Skill 名称 | 功能描述 | 使用场景 |
+|------------|----------|----------|
+| `clarification_first` | 关键信息缺失时暂停并询问用户 | 避免错误执行（行为策略） |
 
 ## 🚀 快速开始
 
@@ -119,8 +126,20 @@ MIT License - 详见 [LICENSE](LICENSE)
 
 ---
 
+## 📚 文档索引
+
+| 文档 | 说明 |
+|------|------|
+| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | 架构设计、多模型协作、系统机制说明 |
+| [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) | 故障排查手册、技能开发经验、常见陷阱 |
+| [examples/usage_examples.md](examples/usage_examples.md) | 10 个使用场景示例（含技能开发） |
+| [PUSH_GUIDE.md](PUSH_GUIDE.md) | GitHub 推送指南（3 种方案） |
+
+---
+
 **项目状态：** ✅ 已完成  
+**GitHub：** https://github.com/tempest-sky/operit-skill-ecosystem  
 **最后更新：** 2026-05-08  
 **作者：** Operit Skill Ecosystem Team
 
-（——日志记录：README.md 生成完成，包含架构图和性能数据。）
+（——日志记录：README.md 已完善，添加文档索引和 GitHub 链接。）
